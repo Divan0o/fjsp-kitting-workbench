@@ -1,0 +1,280 @@
+{
+  "n_cases": 30,
+  "case_ids": [
+    "CASE_001",
+    "CASE_002",
+    "CASE_003",
+    "CASE_004",
+    "CASE_005",
+    "CASE_006",
+    "CASE_007",
+    "CASE_008",
+    "CASE_009",
+    "CASE_010",
+    "CASE_011",
+    "CASE_012",
+    "CASE_013",
+    "CASE_014",
+    "CASE_015",
+    "CASE_016",
+    "CASE_017",
+    "CASE_018",
+    "CASE_019",
+    "CASE_020",
+    "CASE_021",
+    "CASE_022",
+    "CASE_023",
+    "CASE_024",
+    "CASE_025",
+    "CASE_026",
+    "CASE_027",
+    "CASE_028",
+    "CASE_029",
+    "CASE_030"
+  ],
+  "runnable_models": [
+    "deepseek-chat",
+    "qwen4-max",
+    "qwen4-35b-a3b"
+  ],
+  "skipped_models": [],
+  "max_repair_rounds": 3,
+  "api_failure_count": 1,
+  "api_failures": [
+    {
+      "model": "deepseek-chat",
+      "case_id": "CASE_030",
+      "round": 2,
+      "error": "HTTP 402 calling deepseek-chat: {\"error\":{\"message\":\"Insufficient Balance (request_id: 99d1a94b-9c9d-4aba-9025-d15566de099a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+    }
+  ],
+  "models": {
+    "deepseek-chat": {
+      "n_total": 30,
+      "n_completed": 29,
+      "n_incomplete_or_failed": 1,
+      "rounds": [
+        {
+          "round": 0,
+          "n_evaluated": 29,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 20.07,
+          "cum_avg_latency_s": 7.55,
+          "cum_total_tokens": 195651,
+          "feasible_mean_degradation_pct": null
+        },
+        {
+          "round": 1,
+          "n_evaluated": 29,
+          "n_total": 30,
+          "feasible_count": 1,
+          "feasible_pct": 3.45,
+          "viol_rate_pct": 96.55,
+          "mean_violations": 14.48,
+          "cum_avg_latency_s": 15.42,
+          "cum_total_tokens": 496627,
+          "feasible_mean_degradation_pct": 363.64
+        },
+        {
+          "round": 2,
+          "n_evaluated": 29,
+          "n_total": 30,
+          "feasible_count": 4,
+          "feasible_pct": 13.79,
+          "viol_rate_pct": 86.21,
+          "mean_violations": 12.93,
+          "cum_avg_latency_s": 22.99,
+          "cum_total_tokens": 791108,
+          "feasible_mean_degradation_pct": 259.12
+        },
+        {
+          "round": 3,
+          "n_evaluated": 29,
+          "n_total": 30,
+          "feasible_count": 6,
+          "feasible_pct": 20.69,
+          "viol_rate_pct": 79.31,
+          "mean_violations": 12.41,
+          "cum_avg_latency_s": 30.19,
+          "cum_total_tokens": 1071925,
+          "feasible_mean_degradation_pct": 257.28
+        }
+      ],
+      "day4_round0_ref": {
+        "n": 30,
+        "feasible_pct": 0.0,
+        "mean_violations": 18.43,
+        "avg_latency_s": 10.63,
+        "total_tokens": 202808
+      },
+      "cache_hits": 29,
+      "new_calls": 0
+    },
+    "qwen4-max": {
+      "n_total": 30,
+      "n_completed": 30,
+      "n_incomplete_or_failed": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 19.43,
+          "cum_avg_latency_s": 18.19,
+          "cum_total_tokens": 188289,
+          "feasible_mean_degradation_pct": null
+        },
+        {
+          "round": 1,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 6,
+          "feasible_pct": 20.0,
+          "viol_rate_pct": 80.0,
+          "mean_violations": 13.2,
+          "cum_avg_latency_s": 38.17,
+          "cum_total_tokens": 496722,
+          "feasible_mean_degradation_pct": 31.63
+        },
+        {
+          "round": 2,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 8,
+          "feasible_pct": 26.67,
+          "viol_rate_pct": 73.33,
+          "mean_violations": 9.3,
+          "cum_avg_latency_s": 56.08,
+          "cum_total_tokens": 776449,
+          "feasible_mean_degradation_pct": 56.09
+        },
+        {
+          "round": 3,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 8,
+          "feasible_pct": 26.67,
+          "viol_rate_pct": 73.33,
+          "mean_violations": 7.33,
+          "cum_avg_latency_s": 74.08,
+          "cum_total_tokens": 1048463,
+          "feasible_mean_degradation_pct": 56.09
+        }
+      ],
+      "day4_round0_ref": {
+        "n": 30,
+        "feasible_pct": 0.0,
+        "mean_violations": 20.63,
+        "avg_latency_s": 17.74,
+        "total_tokens": 185144
+      },
+      "cache_hits": 30,
+      "new_calls": 0
+    },
+    "qwen4-35b-a3b": {
+      "n_total": 30,
+      "n_completed": 30,
+      "n_incomplete_or_failed": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 26.77,
+          "cum_avg_latency_s": 12.15,
+          "cum_total_tokens": 216519,
+          "feasible_mean_degradation_pct": null
+        },
+        {
+          "round": 1,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 18.8,
+          "cum_avg_latency_s": 22.45,
+          "cum_total_tokens": 517264,
+          "feasible_mean_degradation_pct": null
+        },
+        {
+          "round": 2,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 14.8,
+          "cum_avg_latency_s": 32.81,
+          "cum_total_tokens": 821850,
+          "feasible_mean_degradation_pct": null
+        },
+        {
+          "round": 3,
+          "n_evaluated": 30,
+          "n_total": 30,
+          "feasible_count": 0,
+          "feasible_pct": 0.0,
+          "viol_rate_pct": 100.0,
+          "mean_violations": 10.7,
+          "cum_avg_latency_s": 43.36,
+          "cum_total_tokens": 1125178,
+          "feasible_mean_degradation_pct": null
+        }
+      ],
+      "day4_round0_ref": {
+        "n": 30,
+        "feasible_pct": 0.0,
+        "mean_violations": 26.7,
+        "avg_latency_s": 10.2,
+        "total_tokens": 195435
+      },
+      "cache_hits": 30,
+      "new_calls": 0
+    }
+  },
+  "constraint_space_reference": {
+    "deepseek-chat": {
+      "n": 30,
+      "feasible_pct": 100.0,
+      "viol_rate_pct": 0.0,
+      "mean_violations": 0.0,
+      "llm_avg_latency_s": 2.29,
+      "cpsat_avg_latency_s": 2.55,
+      "total_avg_latency_s": 4.84,
+      "total_tokens": 106706,
+      "feasible_mean_degradation_pct": 0.0
+    },
+    "qwen4-max": {
+      "n": 30,
+      "feasible_pct": 100.0,
+      "viol_rate_pct": 0.0,
+      "mean_violations": 0.0,
+      "llm_avg_latency_s": 3.84,
+      "cpsat_avg_latency_s": 2.55,
+      "total_avg_latency_s": 6.39,
+      "total_tokens": 114572,
+      "feasible_mean_degradation_pct": 0.0
+    },
+    "qwen4-35b-a3b": {
+      "n": 30,
+      "feasible_pct": 100.0,
+      "viol_rate_pct": 0.0,
+      "mean_violations": 0.0,
+      "llm_avg_latency_s": 2.82,
+      "cpsat_avg_latency_s": 2.55,
+      "total_avg_latency_s": 5.38,
+      "total_tokens": 114973,
+      "feasible_mean_degradation_pct": 0.0
+    }
+  }
+}

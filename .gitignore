@@ -19,6 +19,7 @@ frontend/dist/
 
 # Experiment raw LLM response caches & mock smoke runs
 experiments/*/cache/
+experiments/*/schedule_repair_cache/
 experiments/day4_llm/
 
 # macOS & IDE artifacts

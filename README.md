@@ -18,9 +18,10 @@ An end-to-end neuro-symbolic scheduling framework, reproducible benchmark suite,
   - L2: Entity existence, routing validity, and global material conservation pre-check.
   - L3: Two-phase CP-SAT Assumptions minimal conflict core extraction, separating recoverable translation errors (local repair with DRAGO rollback) from physical business conflicts requiring human-in-the-loop relaxation.
 
-- **Multi-Model Empirical Benchmark (540 Real API Runs)**:
+- **Multi-Model Empirical Benchmark (540 Real API Runs + 3-Round Schedule-Space Repair Baseline)**:
   - 150 standard + 30 high-noise colloquial Chinese shop-floor cases with 12 hidden state variants evaluated on deepseek-chat, qwen4-max, and qwen4-35b-a3b.
-  - Direct LLM scheduling incurs 100.00% hard-constraint violations (18.43-26.70 violations/case), whereas the proposed L1-L3 closed loop achieves 0.00% schedule violations across all three models, up to 98.00% / 93.33% Exact Match (98.96% / 99.37% field-level F1) on deepseek-chat, and verified self-repair + 3 DRAGO rollback protections on qwen4-35b-a3b.
+  - Direct LLM scheduling incurs 100.00% hard-constraint violations (18.43-26.70 violations/case). Even with **3 rounds of auditor-guided schedule-space repair**, feasibility only reaches **20.69% (deepseek-chat, +257.3% objective degradation, 30.2s, ~1.07M tokens)**, **26.67% (qwen4-max, +56.1% degradation, 74.1s, ~1.05M tokens)**, and **0.00% (qwen4-35b-a3b, 43.4s, ~1.13M tokens)**.
+  - By contrast, moving repair into **constraint space (L1-L3 JSON + CP-SAT)** achieves **100.00% feasibility (0.00% violations)** in **4.8–6.4 s** using **~9–10x fewer tokens (~107k–115k)**, up to 98.00% / 93.33% Exact Match (98.96% / 99.37% field-level F1) on deepseek-chat, and verified self-repair + 3 DRAGO rollback protections on qwen4-35b-a3b.
 
 ## Empirical Results Overview
 

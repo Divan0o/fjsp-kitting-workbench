@@ -24,15 +24,15 @@
 
 ### 1. MK01–MK10 多类求解基线与 VI-CP-SAT 对比（60 s 限时）
 
-[experiments/paper_ready_v2/figures/fig1_solver_comparison_v2.png]
+![求解方法对比](experiments/paper_ready_v2/figures/fig1_solver_comparison_v2.png)
 
 ### 2. 三模型直出违规消融、标准/困难集分层对比与自纠错收敛
 
-[experiments/paper_ready_v2/figures/fig4_llm_multimodel_convergence_v2.png]
+![多模型护栏消融](experiments/paper_ready_v2/figures/fig4_llm_multimodel_convergence_v2.png)
 
 ### 3. S3 场景共享抢料冲突核心定位与人在环松弛甘特图
 
-[experiments/paper_ready_v2/figures/fig5_case_study_gantt_v2.png]
+![S3 案例甘特图](experiments/paper_ready_v2/figures/fig5_case_study_gantt_v2.png)
 
 ## 仓库目录结构
 

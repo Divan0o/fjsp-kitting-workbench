@@ -26,15 +26,15 @@ An end-to-end neuro-symbolic scheduling framework, reproducible benchmark suite,
 
 ### 1. Solver & Valid Inequality Comparison (MK01-MK10, 60 s Limit)
 
-[experiments/paper_ready_v2/figures/fig1_solver_comparison_v2.png]
+![Solver Comparison](experiments/paper_ready_v2/figures/fig1_solver_comparison_v2.png)
 
 ### 2. Multi-Model Guardrail Ablation & Colloquial Hard-Set Evaluation
 
-[experiments/paper_ready_v2/figures/fig4_llm_multimodel_convergence_v2.png]
+![Multi-Model Ablation](experiments/paper_ready_v2/figures/fig4_llm_multimodel_convergence_v2.png)
 
 ### 3. Human-in-the-Loop Conflict Core Diagnosis & Relaxation (Scenario S3)
 
-[experiments/paper_ready_v2/figures/fig5_case_study_gantt_v2.png]
+![Case Study S3](experiments/paper_ready_v2/figures/fig5_case_study_gantt_v2.png)
 
 ## Repository Structure
 

@@ -1,5 +1,7 @@
 # FJSP-Kitting Neuro-Symbolic Collaborative Scheduling Workbench
 
+> Language: **English** | [简体中文](README_zh.md)
+
 **Collaborative Flexible Job Shop Scheduling with Multi-Material Kitting Constraints via Large Language Models and Constraint Programming (OR-Tools CP-SAT)**
 
 An end-to-end neuro-symbolic scheduling framework, reproducible benchmark suite, and interactive 12-column web workbench that decouples natural-language disturbance formalization (LLMs) from exact bi-objective optimization and infeasibility diagnosis (OR-Tools CP-SAT).

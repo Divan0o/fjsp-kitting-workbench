@@ -1,0 +1,36 @@
+{
+  "deepseek-chat": {
+    "cache_hits": 15,
+    "new_generation_calls": 162,
+    "rounds": [
+      {
+        "round": 0,
+        "l1_l2_pass_pct": 93.33,
+        "exact_match_pct": 98.0,
+        "dual_state_consistency_pct": 100.0,
+        "drago_rollbacks": 0
+      },
+      {
+        "round": 1,
+        "l1_l2_pass_pct": 93.33,
+        "exact_match_pct": 98.0,
+        "dual_state_consistency_pct": 100.0,
+        "drago_rollbacks": 0
+      },
+      {
+        "round": 2,
+        "l1_l2_pass_pct": 93.33,
+        "exact_match_pct": 98.0,
+        "dual_state_consistency_pct": 100.0,
+        "drago_rollbacks": 0
+      },
+      {
+        "round": 3,
+        "l1_l2_pass_pct": 93.33,
+        "exact_match_pct": 98.0,
+        "dual_state_consistency_pct": 100.0,
+        "drago_rollbacks": 0
+      }
+    ]
+  }
+}

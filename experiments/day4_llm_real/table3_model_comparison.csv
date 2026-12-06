@@ -1,0 +1,2 @@
+model,cases,exact_match_pct,field_precision_pct,field_recall_pct,field_f1_pct,kitting_em_pct,kitting_f1_pct,dual_state_consistency_pct,c1_deficit_intercept_pct,c2_conflict_core_pct,c3_clarification_recall_pct,audit_violation_rate_pct,mean_audit_violations,avg_latency_ms,total_tokens
+deepseek-chat,150,98.0,99.6,98.33,98.96,99.01,99.81,100.0,100.0,80.0,90.0,2.0,0.02,2429.8,550724

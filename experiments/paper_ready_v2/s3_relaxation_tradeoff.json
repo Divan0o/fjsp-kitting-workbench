@@ -1,0 +1,89 @@
+{
+  "baseline": {
+    "status": "OPTIMAL",
+    "makespan": 37,
+    "weighted_tardiness": 5,
+    "objective_value": 47.0,
+    "solve_time_ms": 15.7
+  },
+  "s3_conflict": {
+    "status": "INFEASIBLE",
+    "solve_time_ms": 8.8,
+    "conflict_core": [
+      {
+        "cid": "C2",
+        "desc": "C2: J2-O1 优先锁 R1 批次b0 (3件)",
+        "kind": "KITTING_PRIORITY_ALLOCATION"
+      },
+      {
+        "cid": "C3",
+        "desc": "C3: J3-O1 优先锁 R1 批次b0 (3件)",
+        "kind": "KITTING_PRIORITY_ALLOCATION"
+      },
+      {
+        "cid": "C4",
+        "desc": "C4: 工件 J1 硬交期 <= 25",
+        "kind": "HARD_DEADLINE"
+      }
+    ]
+  },
+  "options": {
+    "opt1_drop_c2": {
+      "status": "OPTIMAL",
+      "engine": "ortools_cpsat",
+      "solve_time_ms": 13.9,
+      "makespan": 49,
+      "weighted_tardiness": 141,
+      "objective_value": 331.0,
+      "best_bound": 331.0,
+      "optimality_gap_pct": 0.0,
+      "num_variables": 251,
+      "num_constraints": 409,
+      "conflict_core": [],
+      "relaxation_options": [],
+      "audit": {
+        "feasible": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    "opt2_drop_c3": {
+      "status": "OPTIMAL",
+      "engine": "ortools_cpsat",
+      "solve_time_ms": 13.3,
+      "makespan": 47,
+      "weighted_tardiness": 79,
+      "objective_value": 205.0,
+      "best_bound": 205.0,
+      "optimality_gap_pct": 0.0,
+      "num_variables": 251,
+      "num_constraints": 409,
+      "conflict_core": [],
+      "relaxation_options": [],
+      "audit": {
+        "feasible": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    "opt3_drop_c4": {
+      "status": "OPTIMAL",
+      "engine": "ortools_cpsat",
+      "solve_time_ms": 20.0,
+      "makespan": 49,
+      "weighted_tardiness": 83,
+      "objective_value": 215.0,
+      "best_bound": 215.0,
+      "optimality_gap_pct": 0.0,
+      "num_variables": 251,
+      "num_constraints": 409,
+      "conflict_core": [],
+      "relaxation_options": [],
+      "audit": {
+        "feasible": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    }
+  }
+}

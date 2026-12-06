@@ -1,0 +1,5 @@
+model,arm,cases,exact_match_pct,field_f1_pct,kitting_f1_pct,dual_state_consistency_pct,c1_deficit_intercept_pct,c2_conflict_core_pct,c3_clarification_recall_pct,audit_violation_rate_pct,mean_audit_violations
+deepseek-chat,Pure-LLM Direct,30,-,-,-,0.0 (feasible%),-,-,-,100.0,18.433
+deepseek-chat,1-Shot No-Repair,150,98.0,98.96,99.81,100.0,100.0,0.0,90.0,0.67,0.007
+deepseek-chat,L1+L2 Repair Only,150,98.0,98.96,99.81,100.0,100.0,0.0,90.0,0.67,0.007
+deepseek-chat,Full L1-L3 Closed-Loop,150,98.0,98.96,99.81,100.0,100.0,80.0,90.0,2.0,0.02

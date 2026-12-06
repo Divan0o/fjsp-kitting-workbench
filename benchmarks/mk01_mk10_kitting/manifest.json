@@ -1,0 +1,871 @@
+{
+  "benchmark_suite": "Brandimarte-1993-MultiMaterial-Kitting",
+  "seed": 42,
+  "source_template": "https://raw.githubusercontent.com/songwenas12/fjsp-drl/main/data_test/Public/Mk{idx:02d}.fjs",
+  "count": 10,
+  "instances": [
+    {
+      "instance_id": "MK01",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk01.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK01.json",
+      "num_jobs": 10,
+      "num_machines": 6,
+      "active_machines": 6,
+      "num_operations": 55,
+      "avg_flexibility": 2.0909,
+      "estimated_no_kitting_cmax0": 44,
+      "kitting_ops": 24,
+      "mid_late_kitting_ops": 14,
+      "mid_late_kitting_ratio": 0.3111,
+      "num_materials": 4,
+      "num_shared_materials": 3,
+      "urgent_jobs": 3,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 18,
+          "supply": 22,
+          "supply_ratio": 1.2222,
+          "spot_qty": 7,
+          "spot_coverage_pct": 38.89,
+          "arrivals": [
+            0,
+            10,
+            23
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 17,
+          "supply": 22,
+          "supply_ratio": 1.2941,
+          "spot_qty": 7,
+          "spot_coverage_pct": 41.18,
+          "arrivals": [
+            0,
+            11,
+            25
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 19,
+          "supply": 23,
+          "supply_ratio": 1.2105,
+          "spot_qty": 8,
+          "spot_coverage_pct": 42.11,
+          "arrivals": [
+            0,
+            11,
+            23
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 15,
+          "supply": 20,
+          "supply_ratio": 1.3333,
+          "spot_qty": 6,
+          "spot_coverage_pct": 40.0,
+          "arrivals": [
+            0,
+            12,
+            23
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK02",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk02.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK02.json",
+      "num_jobs": 10,
+      "num_machines": 6,
+      "active_machines": 6,
+      "num_operations": 58,
+      "avg_flexibility": 4.1034,
+      "estimated_no_kitting_cmax0": 30,
+      "kitting_ops": 24,
+      "mid_late_kitting_ops": 14,
+      "mid_late_kitting_ratio": 0.2917,
+      "num_materials": 4,
+      "num_shared_materials": 3,
+      "urgent_jobs": 3,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 19,
+          "supply": 23,
+          "supply_ratio": 1.2105,
+          "spot_qty": 8,
+          "spot_coverage_pct": 42.11,
+          "arrivals": [
+            0,
+            8,
+            17
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 19,
+          "supply": 24,
+          "supply_ratio": 1.2632,
+          "spot_qty": 7,
+          "spot_coverage_pct": 36.84,
+          "arrivals": [
+            0,
+            7,
+            16
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 22,
+          "supply": 28,
+          "supply_ratio": 1.2727,
+          "spot_qty": 9,
+          "spot_coverage_pct": 40.91,
+          "arrivals": [
+            0,
+            7,
+            17
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 11,
+          "supply": 14,
+          "supply_ratio": 1.2727,
+          "spot_qty": 4,
+          "spot_coverage_pct": 36.36,
+          "arrivals": [
+            0,
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK03",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk03.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK03.json",
+      "num_jobs": 15,
+      "num_machines": 8,
+      "active_machines": 8,
+      "num_operations": 150,
+      "avg_flexibility": 3.0067,
+      "estimated_no_kitting_cmax0": 204,
+      "kitting_ops": 55,
+      "mid_late_kitting_ops": 40,
+      "mid_late_kitting_ratio": 0.2963,
+      "num_materials": 5,
+      "num_shared_materials": 3,
+      "urgent_jobs": 4,
+      "urgent_ratio": 0.2667,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 29,
+          "supply": 35,
+          "supply_ratio": 1.2069,
+          "spot_qty": 13,
+          "spot_coverage_pct": 44.83,
+          "arrivals": [
+            0,
+            56,
+            110
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 30,
+          "supply": 38,
+          "supply_ratio": 1.2667,
+          "spot_qty": 12,
+          "spot_coverage_pct": 40.0,
+          "arrivals": [
+            0,
+            51,
+            112
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 36,
+          "supply": 44,
+          "supply_ratio": 1.2222,
+          "spot_qty": 15,
+          "spot_coverage_pct": 41.67,
+          "arrivals": [
+            0,
+            47,
+            117
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 22,
+          "supply": 27,
+          "supply_ratio": 1.2273,
+          "spot_qty": 9,
+          "spot_coverage_pct": 40.91,
+          "arrivals": [
+            0,
+            50,
+            109
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 21,
+          "supply": 26,
+          "supply_ratio": 1.2381,
+          "spot_qty": 8,
+          "spot_coverage_pct": 38.1,
+          "arrivals": [
+            0,
+            56,
+            117
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK04",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk04.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK04.json",
+      "num_jobs": 15,
+      "num_machines": 8,
+      "active_machines": 8,
+      "num_operations": 90,
+      "avg_flexibility": 1.9111,
+      "estimated_no_kitting_cmax0": 79,
+      "kitting_ops": 37,
+      "mid_late_kitting_ops": 22,
+      "mid_late_kitting_ratio": 0.2933,
+      "num_materials": 5,
+      "num_shared_materials": 3,
+      "urgent_jobs": 4,
+      "urgent_ratio": 0.2667,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 15,
+          "supply": 19,
+          "supply_ratio": 1.2667,
+          "spot_qty": 6,
+          "spot_coverage_pct": 40.0,
+          "arrivals": [
+            0,
+            20,
+            44
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 26,
+          "supply": 31,
+          "supply_ratio": 1.1923,
+          "spot_qty": 11,
+          "spot_coverage_pct": 42.31,
+          "arrivals": [
+            0,
+            19,
+            45
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 32,
+          "supply": 38,
+          "supply_ratio": 1.1875,
+          "spot_qty": 12,
+          "spot_coverage_pct": 37.5,
+          "arrivals": [
+            0,
+            19,
+            42
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 15,
+          "supply": 20,
+          "supply_ratio": 1.3333,
+          "spot_qty": 6,
+          "spot_coverage_pct": 40.0,
+          "arrivals": [
+            0,
+            22,
+            43
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 9,
+          "supply": 12,
+          "supply_ratio": 1.3333,
+          "spot_qty": 4,
+          "spot_coverage_pct": 44.44,
+          "arrivals": [
+            0,
+            18,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK05",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk05.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK05.json",
+      "num_jobs": 15,
+      "num_machines": 4,
+      "active_machines": 4,
+      "num_operations": 106,
+      "avg_flexibility": 1.7075,
+      "estimated_no_kitting_cmax0": 187,
+      "kitting_ops": 42,
+      "mid_late_kitting_ops": 27,
+      "mid_late_kitting_ratio": 0.2967,
+      "num_materials": 5,
+      "num_shared_materials": 3,
+      "urgent_jobs": 4,
+      "urgent_ratio": 0.2667,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 42,
+          "supply": 51,
+          "supply_ratio": 1.2143,
+          "spot_qty": 18,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            50,
+            105
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 25,
+          "supply": 31,
+          "supply_ratio": 1.24,
+          "spot_qty": 9,
+          "spot_coverage_pct": 36.0,
+          "arrivals": [
+            0,
+            42,
+            103
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 30,
+          "supply": 36,
+          "supply_ratio": 1.2,
+          "spot_qty": 11,
+          "spot_coverage_pct": 36.67,
+          "arrivals": [
+            0,
+            51,
+            108
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 26,
+          "supply": 33,
+          "supply_ratio": 1.2692,
+          "spot_qty": 11,
+          "spot_coverage_pct": 42.31,
+          "arrivals": [
+            0,
+            43,
+            97
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 7,
+          "supply": 9,
+          "supply_ratio": 1.2857,
+          "spot_qty": 3,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            47,
+            108
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK06",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk06.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK06.json",
+      "num_jobs": 10,
+      "num_machines": 15,
+      "active_machines": 10,
+      "num_operations": 150,
+      "avg_flexibility": 3.2667,
+      "estimated_no_kitting_cmax0": 71,
+      "kitting_ops": 52,
+      "mid_late_kitting_ops": 42,
+      "mid_late_kitting_ratio": 0.3,
+      "num_materials": 5,
+      "num_shared_materials": 3,
+      "urgent_jobs": 3,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 56,
+          "supply": 72,
+          "supply_ratio": 1.2857,
+          "spot_qty": 24,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            18,
+            40
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 42,
+          "supply": 51,
+          "supply_ratio": 1.2143,
+          "spot_qty": 18,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            18,
+            38
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 37,
+          "supply": 47,
+          "supply_ratio": 1.2703,
+          "spot_qty": 15,
+          "spot_coverage_pct": 40.54,
+          "arrivals": [
+            0,
+            19,
+            38
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 14,
+          "supply": 18,
+          "supply_ratio": 1.2857,
+          "spot_qty": 5,
+          "spot_coverage_pct": 35.71,
+          "arrivals": [
+            0,
+            16,
+            38
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 17,
+          "supply": 22,
+          "supply_ratio": 1.2941,
+          "spot_qty": 7,
+          "spot_coverage_pct": 41.18,
+          "arrivals": [
+            0,
+            20,
+            38
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK07",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk07.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK07.json",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "active_machines": 5,
+      "num_operations": 100,
+      "avg_flexibility": 2.83,
+      "estimated_no_kitting_cmax0": 169,
+      "kitting_ops": 44,
+      "mid_late_kitting_ops": 24,
+      "mid_late_kitting_ratio": 0.3,
+      "num_materials": 5,
+      "num_shared_materials": 3,
+      "urgent_jobs": 6,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 24,
+          "supply": 31,
+          "supply_ratio": 1.2917,
+          "spot_qty": 9,
+          "spot_coverage_pct": 37.5,
+          "arrivals": [
+            0,
+            47,
+            95
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 37,
+          "supply": 48,
+          "supply_ratio": 1.2973,
+          "spot_qty": 14,
+          "spot_coverage_pct": 37.84,
+          "arrivals": [
+            0,
+            38,
+            95
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 24,
+          "supply": 31,
+          "supply_ratio": 1.2917,
+          "spot_qty": 9,
+          "spot_coverage_pct": 37.5,
+          "arrivals": [
+            0,
+            44,
+            96
+          ]
+        },
+        "R4": {
+          "shared": false,
+          "demand": 18,
+          "supply": 23,
+          "supply_ratio": 1.2778,
+          "spot_qty": 8,
+          "spot_coverage_pct": 44.44,
+          "arrivals": [
+            0,
+            44,
+            89
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 15,
+          "supply": 20,
+          "supply_ratio": 1.3333,
+          "spot_qty": 6,
+          "spot_coverage_pct": 40.0,
+          "arrivals": [
+            0,
+            45,
+            94
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK08",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk08.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK08.json",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "active_machines": 9,
+      "num_operations": 225,
+      "avg_flexibility": 1.4311,
+      "estimated_no_kitting_cmax0": 566,
+      "kitting_ops": 82,
+      "mid_late_kitting_ops": 62,
+      "mid_late_kitting_ratio": 0.3024,
+      "num_materials": 6,
+      "num_shared_materials": 4,
+      "urgent_jobs": 6,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 47,
+          "supply": 56,
+          "supply_ratio": 1.1915,
+          "spot_qty": 18,
+          "spot_coverage_pct": 38.3,
+          "arrivals": [
+            0,
+            130,
+            325
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 60,
+          "supply": 74,
+          "supply_ratio": 1.2333,
+          "spot_qty": 27,
+          "spot_coverage_pct": 45.0,
+          "arrivals": [
+            0,
+            154,
+            295
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 45,
+          "supply": 57,
+          "supply_ratio": 1.2667,
+          "spot_qty": 20,
+          "spot_coverage_pct": 44.44,
+          "arrivals": [
+            0,
+            139,
+            315
+          ]
+        },
+        "R4": {
+          "shared": true,
+          "demand": 49,
+          "supply": 59,
+          "supply_ratio": 1.2041,
+          "spot_qty": 21,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            157,
+            323
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 21,
+          "supply": 25,
+          "supply_ratio": 1.1905,
+          "spot_qty": 8,
+          "spot_coverage_pct": 38.1,
+          "arrivals": [
+            0,
+            144,
+            301
+          ]
+        },
+        "R6": {
+          "shared": false,
+          "demand": 21,
+          "supply": 27,
+          "supply_ratio": 1.2857,
+          "spot_qty": 9,
+          "spot_coverage_pct": 42.86,
+          "arrivals": [
+            0,
+            139,
+            303
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK09",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk09.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK09.json",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "active_machines": 10,
+      "num_operations": 240,
+      "avg_flexibility": 2.525,
+      "estimated_no_kitting_cmax0": 366,
+      "kitting_ops": 86,
+      "mid_late_kitting_ops": 66,
+      "mid_late_kitting_ratio": 0.3,
+      "num_materials": 6,
+      "num_shared_materials": 4,
+      "urgent_jobs": 6,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 43,
+          "supply": 54,
+          "supply_ratio": 1.2558,
+          "spot_qty": 16,
+          "spot_coverage_pct": 37.21,
+          "arrivals": [
+            0,
+            102,
+            202
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 47,
+          "supply": 57,
+          "supply_ratio": 1.2128,
+          "spot_qty": 17,
+          "spot_coverage_pct": 36.17,
+          "arrivals": [
+            0,
+            87,
+            193
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 46,
+          "supply": 56,
+          "supply_ratio": 1.2174,
+          "spot_qty": 17,
+          "spot_coverage_pct": 36.96,
+          "arrivals": [
+            0,
+            101,
+            209
+          ]
+        },
+        "R4": {
+          "shared": true,
+          "demand": 57,
+          "supply": 68,
+          "supply_ratio": 1.193,
+          "spot_qty": 24,
+          "spot_coverage_pct": 42.11,
+          "arrivals": [
+            0,
+            96,
+            198
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 17,
+          "supply": 22,
+          "supply_ratio": 1.2941,
+          "spot_qty": 7,
+          "spot_coverage_pct": 41.18,
+          "arrivals": [
+            0,
+            91,
+            201
+          ]
+        },
+        "R6": {
+          "shared": false,
+          "demand": 29,
+          "supply": 35,
+          "supply_ratio": 1.2069,
+          "spot_qty": 11,
+          "spot_coverage_pct": 37.93,
+          "arrivals": [
+            0,
+            86,
+            211
+          ]
+        }
+      }
+    },
+    {
+      "instance_id": "MK10",
+      "raw_fjs_file": "benchmarks/raw_fjs/mk10.fjs",
+      "json_file": "benchmarks/mk01_mk10_kitting/MK10.json",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "active_machines": 11,
+      "num_operations": 240,
+      "avg_flexibility": 2.9833,
+      "estimated_no_kitting_cmax0": 247,
+      "kitting_ops": 86,
+      "mid_late_kitting_ops": 66,
+      "mid_late_kitting_ratio": 0.3,
+      "num_materials": 6,
+      "num_shared_materials": 4,
+      "urgent_jobs": 6,
+      "urgent_ratio": 0.3,
+      "materials": {
+        "R1": {
+          "shared": true,
+          "demand": 47,
+          "supply": 60,
+          "supply_ratio": 1.2766,
+          "spot_qty": 21,
+          "spot_coverage_pct": 44.68,
+          "arrivals": [
+            0,
+            60,
+            133
+          ]
+        },
+        "R2": {
+          "shared": true,
+          "demand": 54,
+          "supply": 66,
+          "supply_ratio": 1.2222,
+          "spot_qty": 24,
+          "spot_coverage_pct": 44.44,
+          "arrivals": [
+            0,
+            60,
+            137
+          ]
+        },
+        "R3": {
+          "shared": true,
+          "demand": 36,
+          "supply": 45,
+          "supply_ratio": 1.25,
+          "spot_qty": 15,
+          "spot_coverage_pct": 41.67,
+          "arrivals": [
+            0,
+            61,
+            137
+          ]
+        },
+        "R4": {
+          "shared": true,
+          "demand": 68,
+          "supply": 86,
+          "supply_ratio": 1.2647,
+          "spot_qty": 25,
+          "spot_coverage_pct": 36.76,
+          "arrivals": [
+            0,
+            65,
+            141
+          ]
+        },
+        "R5": {
+          "shared": false,
+          "demand": 19,
+          "supply": 23,
+          "supply_ratio": 1.2105,
+          "spot_qty": 7,
+          "spot_coverage_pct": 36.84,
+          "arrivals": [
+            0,
+            58,
+            131
+          ]
+        },
+        "R6": {
+          "shared": false,
+          "demand": 18,
+          "supply": 22,
+          "supply_ratio": 1.2222,
+          "spot_qty": 8,
+          "spot_coverage_pct": 44.44,
+          "arrivals": [
+            0,
+            57,
+            131
+          ]
+        }
+      }
+    }
+  ]
+}

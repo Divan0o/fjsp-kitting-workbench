@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-03T01:41:40",
+  "max_points": 7,
+  "per_point_time_limit_sec": 10.0,
+  "instances": {
+    "MK01": {
+      "num_points": 5,
+      "points": [
+        {
+          "makespan_ub": 40,
+          "makespan": 40,
+          "weighted_tardiness": 54,
+          "status": "OPTIMAL",
+          "optimality_gap_pct": 0.0,
+          "solve_time_ms": 604.9
+        },
+        {
+          "makespan_ub": 42,
+          "makespan": 42,
+          "weighted_tardiness": 39,
+          "status": "OPTIMAL",
+          "optimality_gap_pct": 0.0,
+          "solve_time_ms": 559.3
+        },
+        {
+          "makespan_ub": 44,
+          "makespan": 44,
+          "weighted_tardiness": 35,
+          "status": "OPTIMAL",
+          "optimality_gap_pct": 0.0,
+          "solve_time_ms": 762.7
+        },
+        {
+          "makespan_ub": 46,
+          "makespan": 45,
+          "weighted_tardiness": 32,
+          "status": "OPTIMAL",
+          "optimality_gap_pct": 0.0,
+          "solve_time_ms": 445.8
+        },
+        {
+          "makespan_ub": 53,
+          "makespan": 53,
+          "weighted_tardiness": 31,
+          "status": "OPTIMAL",
+          "optimality_gap_pct": 0.0,
+          "solve_time_ms": 1862.6
+        }
+      ]
+    },
+    "MK04": {
+      "num_points": 4,
+      "points": [
+        {
+          "makespan_ub": 61,
+          "makespan": 61,
+          "weighted_tardiness": 31,
+          "status": "FEASIBLE",
+          "optimality_gap_pct": 96.5021,
+          "solve_time_ms": 10015.8
+        },
+        {
+          "makespan_ub": 63,
+          "makespan": 62,
+          "weighted_tardiness": 30,
+          "status": "FEASIBLE",
+          "optimality_gap_pct": 86.5547,
+          "solve_time_ms": 10016.7
+        },
+        {
+          "makespan_ub": 70,
+          "makespan": 69,
+          "weighted_tardiness": 29,
+          "status": "FEASIBLE",
+          "optimality_gap_pct": 72.3581,
+          "solve_time_ms": 10017.7
+        },
+        {
+          "makespan_ub": 72,
+          "makespan": 72,
+          "weighted_tardiness": 28,
+          "status": "FEASIBLE",
+          "optimality_gap_pct": 99.6415,
+          "solve_time_ms": 10013.9
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Secrets & local environment (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+eval/models_config.json
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node / Frontend builds
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Experiment raw LLM response caches & mock smoke runs
+experiments/*/cache/
+experiments/day4_llm/
+
+# macOS & IDE artifacts
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.log
+*.pid

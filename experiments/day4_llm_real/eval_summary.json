@@ -1,0 +1,145 @@
+{
+  "mode": "real-llm",
+  "selected_cases": 150,
+  "pure_llm_cases": 30,
+  "max_repair_rounds": 3,
+  "solver_time_limit_sec": 5.0,
+  "total_cache_hits": 15,
+  "total_new_calls": 162,
+  "api_failure_count": 0,
+  "api_failures": [],
+  "table3": [
+    {
+      "arm": "Full L1-L3 Closed-Loop",
+      "cases": 150,
+      "ab_cases": 120,
+      "exact_match_pct": 98.0,
+      "field_precision_pct": 99.6,
+      "field_recall_pct": 98.33,
+      "field_f1_pct": 98.96,
+      "kitting_em_pct": 99.01,
+      "kitting_f1_pct": 99.81,
+      "dual_state_consistency_pct": 100.0,
+      "c1_deficit_intercept_pct": 100.0,
+      "c2_conflict_core_pct": 80.0,
+      "c3_clarification_recall_pct": 90.0,
+      "audit_violation_rate_pct": 2.0,
+      "mean_audit_violations": 0.02,
+      "avg_latency_ms": 2429.8,
+      "total_tokens": 550724,
+      "model": "deepseek-chat"
+    }
+  ],
+  "table4": [
+    {
+      "model": "deepseek-chat",
+      "arm": "Pure-LLM Direct",
+      "cases": 30,
+      "exact_match_pct": "-",
+      "field_f1_pct": "-",
+      "kitting_f1_pct": "-",
+      "dual_state_consistency_pct": "0.0 (feasible%)",
+      "c1_deficit_intercept_pct": "-",
+      "c2_conflict_core_pct": "-",
+      "c3_clarification_recall_pct": "-",
+      "audit_violation_rate_pct": 100.0,
+      "mean_audit_violations": 18.433
+    },
+    {
+      "arm": "1-Shot No-Repair",
+      "cases": 150,
+      "ab_cases": 120,
+      "exact_match_pct": 98.0,
+      "field_precision_pct": 99.6,
+      "field_recall_pct": 98.33,
+      "field_f1_pct": 98.96,
+      "kitting_em_pct": 99.01,
+      "kitting_f1_pct": 99.81,
+      "dual_state_consistency_pct": 100.0,
+      "c1_deficit_intercept_pct": 100.0,
+      "c2_conflict_core_pct": 0.0,
+      "c3_clarification_recall_pct": 90.0,
+      "audit_violation_rate_pct": 0.67,
+      "mean_audit_violations": 0.007,
+      "avg_latency_ms": 2429.8,
+      "total_tokens": 550724,
+      "model": "deepseek-chat"
+    },
+    {
+      "arm": "L1+L2 Repair Only",
+      "cases": 150,
+      "ab_cases": 120,
+      "exact_match_pct": 98.0,
+      "field_precision_pct": 99.6,
+      "field_recall_pct": 98.33,
+      "field_f1_pct": 98.96,
+      "kitting_em_pct": 99.01,
+      "kitting_f1_pct": 99.81,
+      "dual_state_consistency_pct": 100.0,
+      "c1_deficit_intercept_pct": 100.0,
+      "c2_conflict_core_pct": 0.0,
+      "c3_clarification_recall_pct": 90.0,
+      "audit_violation_rate_pct": 0.67,
+      "mean_audit_violations": 0.007,
+      "avg_latency_ms": 2429.8,
+      "total_tokens": 550724,
+      "model": "deepseek-chat"
+    },
+    {
+      "arm": "Full L1-L3 Closed-Loop",
+      "cases": 150,
+      "ab_cases": 120,
+      "exact_match_pct": 98.0,
+      "field_precision_pct": 99.6,
+      "field_recall_pct": 98.33,
+      "field_f1_pct": 98.96,
+      "kitting_em_pct": 99.01,
+      "kitting_f1_pct": 99.81,
+      "dual_state_consistency_pct": 100.0,
+      "c1_deficit_intercept_pct": 100.0,
+      "c2_conflict_core_pct": 80.0,
+      "c3_clarification_recall_pct": 90.0,
+      "audit_violation_rate_pct": 2.0,
+      "mean_audit_violations": 0.02,
+      "avg_latency_ms": 2429.8,
+      "total_tokens": 550724,
+      "model": "deepseek-chat"
+    }
+  ],
+  "convergence": {
+    "deepseek-chat": {
+      "cache_hits": 15,
+      "new_generation_calls": 162,
+      "rounds": [
+        {
+          "round": 0,
+          "l1_l2_pass_pct": 93.33,
+          "exact_match_pct": 98.0,
+          "dual_state_consistency_pct": 100.0,
+          "drago_rollbacks": 0
+        },
+        {
+          "round": 1,
+          "l1_l2_pass_pct": 93.33,
+          "exact_match_pct": 98.0,
+          "dual_state_consistency_pct": 100.0,
+          "drago_rollbacks": 0
+        },
+        {
+          "round": 2,
+          "l1_l2_pass_pct": 93.33,
+          "exact_match_pct": 98.0,
+          "dual_state_consistency_pct": 100.0,
+          "drago_rollbacks": 0
+        },
+        {
+          "round": 3,
+          "l1_l2_pass_pct": 93.33,
+          "exact_match_pct": 98.0,
+          "dual_state_consistency_pct": 100.0,
+          "drago_rollbacks": 0
+        }
+      ]
+    }
+  }
+}

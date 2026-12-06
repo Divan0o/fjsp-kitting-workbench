@@ -1,0 +1,908 @@
+{
+  "preset_id": "S3",
+  "preset_title": "物理无解：R1 第1批晚到 + J1 硬交期撞车",
+  "preset_text": "物料 R1 第1批延误到 30，并且要求 J1 必须在 25 前硬交期完工，同时 J2 工序1优先锁 R1 现货批次0，J3 工序1优先锁 R1 现货批次0。",
+  "baseline": {
+    "status": "OPTIMAL",
+    "makespan": 37,
+    "weighted_tardiness": 5,
+    "objective_value": 47.0,
+    "solve_time_ms": 21.7,
+    "audit": {
+      "feasible": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "schedule": [
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 1,
+        "op_name": "壳体加工",
+        "machine": "M1",
+        "start": 0,
+        "end": 5,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 0,
+            "qty": 3,
+            "arrival": 0
+          },
+          {
+            "material_id": "R2",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 1,
+        "op_name": "底座加工",
+        "machine": "M2",
+        "start": 0,
+        "end": 5,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          },
+          {
+            "material_id": "R3",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 1,
+        "op_name": "精车",
+        "machine": "M1",
+        "start": 5,
+        "end": 10,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R4",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 2,
+        "op_name": "电控装配",
+        "machine": "M4",
+        "start": 5,
+        "end": 10,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R3",
+            "batch_id": 0,
+            "qty": 3,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 2,
+        "op_name": "精密合装",
+        "machine": "M5",
+        "start": 5,
+        "end": 10,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 3,
+        "op_name": "老化测试",
+        "machine": "M5",
+        "start": 10,
+        "end": 14,
+        "duration": 4,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 28,
+        "op_id": 1,
+        "op_name": "粗加工",
+        "machine": "M1",
+        "start": 14,
+        "end": 20,
+        "duration": 6,
+        "kit_ready": 14,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 1,
+            "qty": 3,
+            "arrival": 14
+          },
+          {
+            "material_id": "R4",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 1,
+        "op_name": "车削",
+        "machine": "M2",
+        "start": 14,
+        "end": 20,
+        "duration": 6,
+        "kit_ready": 14,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 1,
+            "qty": 3,
+            "arrival": 14
+          }
+        ]
+      },
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 3,
+        "op_name": "联调测试",
+        "machine": "M5",
+        "start": 14,
+        "end": 20,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 2,
+        "op_name": "模块装配",
+        "machine": "M4",
+        "start": 16,
+        "end": 22,
+        "duration": 6,
+        "kit_ready": 16,
+        "allocations": [
+          {
+            "material_id": "R3",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 16
+          }
+        ]
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 1,
+        "op_name": "箱体铣削",
+        "machine": "M1",
+        "start": 20,
+        "end": 27,
+        "duration": 7,
+        "kit_ready": 20,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 0,
+            "qty": 1,
+            "arrival": 0
+          },
+          {
+            "material_id": "R1",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 14
+          },
+          {
+            "material_id": "R4",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 20
+          }
+        ]
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 28,
+        "op_id": 2,
+        "op_name": "精铣",
+        "machine": "M2",
+        "start": 20,
+        "end": 27,
+        "duration": 7,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 2,
+        "op_name": "钻孔",
+        "machine": "M3",
+        "start": 20,
+        "end": 26,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R4",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 3,
+        "op_name": "出厂检验",
+        "machine": "M5",
+        "start": 22,
+        "end": 27,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 2,
+        "op_name": "主轴装配",
+        "machine": "M3",
+        "start": 27,
+        "end": 32,
+        "duration": 5,
+        "kit_ready": 18,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 18
+          }
+        ]
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 28,
+        "op_id": 3,
+        "op_name": "部装",
+        "machine": "M4",
+        "start": 27,
+        "end": 33,
+        "duration": 6,
+        "kit_ready": 18,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 18
+          }
+        ]
+      },
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 3,
+        "op_name": "总装",
+        "machine": "M5",
+        "start": 27,
+        "end": 32,
+        "duration": 5,
+        "kit_ready": 18,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 18
+          },
+          {
+            "material_id": "R3",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 16
+          }
+        ]
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 3,
+        "op_name": "终检包装",
+        "machine": "M5",
+        "start": 32,
+        "end": 37,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": []
+      }
+    ]
+  },
+  "s3_perturbation": {
+    "parser_source": "direct_rule_baseline",
+    "operations": [
+      {
+        "cid": "C1",
+        "op_type": "MATERIAL_SUPPLY_UPDATE",
+        "material_id": "R1",
+        "batch_id": 1,
+        "new_arrival_time": 30,
+        "new_quantity": null
+      },
+      {
+        "cid": "C2",
+        "op_type": "KITTING_PRIORITY_ALLOCATION",
+        "job_id": "J2",
+        "op_id": 1,
+        "material_id": "R1",
+        "target_batch_id": 0,
+        "mode": "RESERVE_FULL"
+      },
+      {
+        "cid": "C3",
+        "op_type": "KITTING_PRIORITY_ALLOCATION",
+        "job_id": "J3",
+        "op_id": 1,
+        "material_id": "R1",
+        "target_batch_id": 0,
+        "mode": "RESERVE_FULL"
+      },
+      {
+        "cid": "C4",
+        "op_type": "DUE_DATE_OR_PRIORITY_UPDATE",
+        "job_id": "J1",
+        "due_date": 25,
+        "weight": null,
+        "is_hard_deadline": true
+      }
+    ],
+    "l2_ok": true,
+    "l2_errors": []
+  },
+  "conflict_diagnosis": {
+    "status": "INFEASIBLE",
+    "solve_time_ms": 10.2,
+    "conflict_core": [
+      {
+        "cid": "C2",
+        "desc": "C2: J2-O1 优先锁 R1 批次b0 (3件)",
+        "kind": "KITTING_PRIORITY_ALLOCATION"
+      },
+      {
+        "cid": "C3",
+        "desc": "C3: J3-O1 优先锁 R1 批次b0 (3件)",
+        "kind": "KITTING_PRIORITY_ALLOCATION"
+      },
+      {
+        "cid": "C4",
+        "desc": "C4: 工件 J1 硬交期 <= 25",
+        "kind": "HARD_DEADLINE"
+      }
+    ],
+    "relaxation_options": [
+      {
+        "action_id": "RELAX_KP_C2",
+        "label": "释放 C2 现货锁定，由求解器自动分配批次",
+        "type": "DROP_KITTING_PRIORITY",
+        "cid": "C2"
+      },
+      {
+        "action_id": "RELAX_KP_C3",
+        "label": "释放 C3 现货锁定，由求解器自动分配批次",
+        "type": "DROP_KITTING_PRIORITY",
+        "cid": "C3"
+      },
+      {
+        "action_id": "RELAX_HD_C4",
+        "label": "松弛 C4（硬交期转为软交期计入拖期）",
+        "type": "DROP_HARD_DEADLINE",
+        "cid": "C4"
+      }
+    ]
+  },
+  "post_relaxation": {
+    "relaxation_applied": {
+      "type": "DROP_HARD_DEADLINE",
+      "cid": "C4",
+      "job_id": "J1"
+    },
+    "status": "OPTIMAL",
+    "makespan": 49,
+    "weighted_tardiness": 83,
+    "objective_value": 215.0,
+    "solve_time_ms": 12.2,
+    "audit": {
+      "feasible": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "schedule": [
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 1,
+        "op_name": "车削",
+        "machine": "M1",
+        "start": 0,
+        "end": 7,
+        "duration": 7,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 0,
+            "qty": 3,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 1,
+        "op_name": "精车",
+        "machine": "M2",
+        "start": 0,
+        "end": 6,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R4",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 1,
+        "op_name": "壳体加工",
+        "machine": "M3",
+        "start": 0,
+        "end": 7,
+        "duration": 7,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 0,
+            "qty": 3,
+            "arrival": 0
+          },
+          {
+            "material_id": "R2",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 2,
+        "op_name": "电控装配",
+        "machine": "M4",
+        "start": 7,
+        "end": 12,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R3",
+            "batch_id": 0,
+            "qty": 3,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 2,
+        "op_name": "钻孔",
+        "machine": "M4",
+        "start": 12,
+        "end": 19,
+        "duration": 7,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R4",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J2",
+        "job_name": "重点急单-伺服箱",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 20,
+        "op_id": 3,
+        "op_name": "联调测试",
+        "machine": "M5",
+        "start": 12,
+        "end": 18,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J3",
+        "job_name": "常规泵体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 32,
+        "op_id": 3,
+        "op_name": "总装",
+        "machine": "M2",
+        "start": 19,
+        "end": 26,
+        "duration": 7,
+        "kit_ready": 16,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          },
+          {
+            "material_id": "R3",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 16
+          }
+        ]
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 2,
+        "op_name": "模块装配",
+        "machine": "M4",
+        "start": 19,
+        "end": 25,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": [
+          {
+            "material_id": "R3",
+            "batch_id": 0,
+            "qty": 2,
+            "arrival": 0
+          }
+        ]
+      },
+      {
+        "job_id": "J6",
+        "job_name": "备品备件批次",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 44,
+        "op_id": 3,
+        "op_name": "出厂检验",
+        "machine": "M3",
+        "start": 25,
+        "end": 31,
+        "duration": 6,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 25,
+        "op_id": 1,
+        "op_name": "粗加工",
+        "machine": "M1",
+        "start": 28,
+        "end": 34,
+        "duration": 6,
+        "kit_ready": 28,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 2,
+            "qty": 3,
+            "arrival": 28
+          },
+          {
+            "material_id": "R4",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 20
+          }
+        ]
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 1,
+        "op_name": "底座加工",
+        "machine": "M2",
+        "start": 28,
+        "end": 33,
+        "duration": 5,
+        "kit_ready": 28,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 2,
+            "qty": 2,
+            "arrival": 28
+          },
+          {
+            "material_id": "R3",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 16
+          }
+        ]
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 1,
+        "op_name": "箱体铣削",
+        "machine": "M2",
+        "start": 33,
+        "end": 39,
+        "duration": 6,
+        "kit_ready": 28,
+        "allocations": [
+          {
+            "material_id": "R1",
+            "batch_id": 2,
+            "qty": 3,
+            "arrival": 28
+          },
+          {
+            "material_id": "R4",
+            "batch_id": 1,
+            "qty": 2,
+            "arrival": 20
+          }
+        ]
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 2,
+        "op_name": "精密合装",
+        "machine": "M5",
+        "start": 33,
+        "end": 38,
+        "duration": 5,
+        "kit_ready": 32,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 2,
+            "qty": 2,
+            "arrival": 32
+          }
+        ]
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 25,
+        "op_id": 2,
+        "op_name": "精铣",
+        "machine": "M3",
+        "start": 34,
+        "end": 39,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J5",
+        "job_name": "VIP急单-执行器",
+        "urgent": true,
+        "weight": 3,
+        "due_date": 24,
+        "op_id": 3,
+        "op_name": "老化测试",
+        "machine": "M5",
+        "start": 38,
+        "end": 42,
+        "duration": 4,
+        "kit_ready": 0,
+        "allocations": []
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 2,
+        "op_name": "主轴装配",
+        "machine": "M3",
+        "start": 39,
+        "end": 44,
+        "duration": 5,
+        "kit_ready": 32,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 2,
+            "qty": 2,
+            "arrival": 32
+          }
+        ]
+      },
+      {
+        "job_id": "J1",
+        "job_name": "标准阀体订单",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 25,
+        "op_id": 3,
+        "op_name": "部装",
+        "machine": "M4",
+        "start": 39,
+        "end": 45,
+        "duration": 6,
+        "kit_ready": 32,
+        "allocations": [
+          {
+            "material_id": "R2",
+            "batch_id": 2,
+            "qty": 2,
+            "arrival": 32
+          }
+        ]
+      },
+      {
+        "job_id": "J4",
+        "job_name": "外贸齿轮箱",
+        "urgent": false,
+        "weight": 1,
+        "due_date": 40,
+        "op_id": 3,
+        "op_name": "终检包装",
+        "machine": "M5",
+        "start": 44,
+        "end": 49,
+        "duration": 5,
+        "kit_ready": 0,
+        "allocations": []
+      }
+    ]
+  }
+}

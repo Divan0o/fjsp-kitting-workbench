@@ -1,0 +1,763 @@
+{
+  "name": "MK01-Kit-10x6 (Brandimarte标准多物料齐套算例)",
+  "machines": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "materials": {
+    "R1": {
+      "name": "主壳体铸件",
+      "unit": "件",
+      "shared": true,
+      "batches": [
+        {
+          "batch_id": 0,
+          "arrival": 0,
+          "qty": 7
+        },
+        {
+          "batch_id": 1,
+          "arrival": 10,
+          "qty": 7
+        },
+        {
+          "batch_id": 2,
+          "arrival": 23,
+          "qty": 8
+        }
+      ]
+    },
+    "R2": {
+      "name": "精密主轴组件",
+      "unit": "套",
+      "shared": true,
+      "batches": [
+        {
+          "batch_id": 0,
+          "arrival": 0,
+          "qty": 7
+        },
+        {
+          "batch_id": 1,
+          "arrival": 11,
+          "qty": 7
+        },
+        {
+          "batch_id": 2,
+          "arrival": 25,
+          "qty": 8
+        }
+      ]
+    },
+    "R3": {
+      "name": "伺服控制模块",
+      "unit": "套",
+      "shared": true,
+      "batches": [
+        {
+          "batch_id": 0,
+          "arrival": 0,
+          "qty": 8
+        },
+        {
+          "batch_id": 1,
+          "arrival": 11,
+          "qty": 7
+        },
+        {
+          "batch_id": 2,
+          "arrival": 23,
+          "qty": 8
+        }
+      ]
+    },
+    "R4": {
+      "name": "液压阀组模块",
+      "unit": "套",
+      "shared": false,
+      "batches": [
+        {
+          "batch_id": 0,
+          "arrival": 0,
+          "qty": 6
+        },
+        {
+          "batch_id": 1,
+          "arrival": 12,
+          "qty": 7
+        },
+        {
+          "batch_id": 2,
+          "arrival": 23,
+          "qty": 7
+        }
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "job_id": "J1",
+      "name": "常规-MK01-订单01",
+      "due_date": 34,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M1": 5,
+            "M3": 4
+          },
+          "bom": {
+            "R1": 3,
+            "R3": 3
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M5": 3,
+            "M3": 5,
+            "M2": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(机加工)",
+          "machines": {
+            "M3": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 6,
+          "name": "工序6(装配齐套)",
+          "machines": {
+            "M6": 6,
+            "M3": 6,
+            "M4": 3
+          },
+          "bom": {
+            "R2": 3
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J2",
+      "name": "急单-MK01-订单02",
+      "due_date": 24,
+      "weight": 3,
+      "urgent": true,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {
+            "R4": 3
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M3": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M1": 2
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M2": 6,
+            "M4": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {
+            "R4": 1
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J3",
+      "name": "常规-MK01-订单03",
+      "due_date": 34,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {
+            "R2": 1,
+            "R4": 1
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {
+            "R2": 1
+          }
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M1": 1,
+            "M5": 5
+          },
+          "bom": {
+            "R2": 1
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J4",
+      "name": "急单-MK01-订单04",
+      "due_date": 21,
+      "weight": 3,
+      "urgent": true,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {
+            "R1": 2,
+            "R2": 3
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(装配齐套)",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {
+            "R1": 3,
+            "R4": 2
+          }
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M3": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M5": 3,
+            "M3": 5,
+            "M2": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {
+            "R2": 1
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J5",
+      "name": "常规-MK01-订单05",
+      "due_date": 35,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M5": 3,
+            "M3": 5,
+            "M2": 1
+          },
+          "bom": {
+            "R4": 1
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M1": 5,
+            "M3": 4
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(机加工)",
+          "machines": {
+            "M2": 6,
+            "M4": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 6,
+          "name": "工序6(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {
+            "R1": 1,
+            "R3": 3
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J6",
+      "name": "常规-MK01-订单06",
+      "due_date": 36,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {
+            "R3": 2
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M1": 2
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(装配齐套)",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {
+            "R2": 1,
+            "R3": 1
+          }
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {
+            "R3": 2
+          }
+        },
+        {
+          "op_id": 6,
+          "name": "工序6(机加工)",
+          "machines": {
+            "M1": 3,
+            "M4": 2
+          },
+          "bom": {}
+        }
+      ]
+    },
+    {
+      "job_id": "J7",
+      "name": "常规-MK01-订单07",
+      "due_date": 28,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M6": 1
+          },
+          "bom": {
+            "R3": 1
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M1": 3,
+            "M4": 2
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {
+            "R1": 3
+          }
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M2": 6,
+            "M5": 1,
+            "M1": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M3": 1
+          },
+          "bom": {
+            "R1": 1,
+            "R3": 1
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J8",
+      "name": "急单-MK01-订单08",
+      "due_date": 25,
+      "weight": 3,
+      "urgent": true,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {
+            "R1": 3,
+            "R4": 3
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(机加工)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M6": 5,
+            "M2": 6,
+            "M1": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M2": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(机加工)",
+          "machines": {
+            "M2": 6,
+            "M4": 6
+          },
+          "bom": {}
+        }
+      ]
+    },
+    {
+      "job_id": "J9",
+      "name": "常规-MK01-订单09",
+      "due_date": 35,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M6": 1
+          },
+          "bom": {
+            "R2": 2,
+            "R4": 3
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(装配齐套)",
+          "machines": {
+            "M1": 1,
+            "M5": 5
+          },
+          "bom": {
+            "R3": 3,
+            "R4": 1
+          }
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M6": 6,
+            "M3": 6,
+            "M4": 3
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M1": 2
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {
+            "R2": 2,
+            "R3": 2
+          }
+        },
+        {
+          "op_id": 6,
+          "name": "工序6(机加工)",
+          "machines": {
+            "M2": 6,
+            "M4": 6
+          },
+          "bom": {}
+        }
+      ]
+    },
+    {
+      "job_id": "J10",
+      "name": "常规-MK01-订单10",
+      "due_date": 31,
+      "weight": 1,
+      "urgent": false,
+      "operations": [
+        {
+          "op_id": 1,
+          "name": "首序领料加工",
+          "machines": {
+            "M3": 4,
+            "M6": 2
+          },
+          "bom": {
+            "R1": 2,
+            "R3": 1
+          }
+        },
+        {
+          "op_id": 2,
+          "name": "工序2(装配齐套)",
+          "machines": {
+            "M3": 4,
+            "M2": 6,
+            "M6": 6
+          },
+          "bom": {
+            "R2": 2
+          }
+        },
+        {
+          "op_id": 3,
+          "name": "工序3(机加工)",
+          "machines": {
+            "M5": 3,
+            "M3": 5,
+            "M2": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 4,
+          "name": "工序4(机加工)",
+          "machines": {
+            "M6": 1
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 5,
+          "name": "工序5(机加工)",
+          "machines": {
+            "M2": 6,
+            "M4": 6
+          },
+          "bom": {}
+        },
+        {
+          "op_id": 6,
+          "name": "工序6(机加工)",
+          "machines": {
+            "M1": 3,
+            "M4": 2
+          },
+          "bom": {}
+        }
+      ]
+    }
+  ],
+  "machine_unavailable": [],
+  "hard_deadlines": [],
+  "kitting_priorities": [],
+  "assignment_rules": [],
+  "objective": {
+    "mode": "WEIGHTED_SUM",
+    "alpha": 1,
+    "beta": 2,
+    "makespan_ub": null
+  }
+}

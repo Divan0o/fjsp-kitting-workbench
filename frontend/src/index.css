@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F5F3EE;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #ECE9E2;
+  --border-grid: #DEDBD4;
+  --border-strong: #C5C1B7;
+  --text-ink: #18191B;
+  --text-muted: #5F6268;
+  --text-faint: #8C8F94;
+  --sig-orange: #D94F1E;
+  --sig-blue: #1D5CE5;
+  --sig-emerald: #16794F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-num {
+  font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Swiss thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F3EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D0CCC3;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B4AFA4;
+}
+
+@keyframes kitFlowDash {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+
+.animate-kit-flow {
+  animation: kitFlowDash 0.85s linear infinite;
+}
+
+.animate-kit-wait {
+  animation: kitFlowDash 1.4s linear infinite;
+}

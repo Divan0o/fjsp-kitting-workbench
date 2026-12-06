@@ -1,0 +1,1155 @@
+{
+  "time_limit_sec": 60.0,
+  "instances": [
+    {
+      "instance_id": "MK01",
+      "num_jobs": 10,
+      "num_machines": 6,
+      "num_operations": 55,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 2.3,
+        "makespan": 48,
+        "weighted_tardiness": 131,
+        "objective_value": 310.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 0.9,
+        "makespan": 58,
+        "weighted_tardiness": 87,
+        "objective_value": 232.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60032.2,
+        "makespan": 54,
+        "weighted_tardiness": 128,
+        "objective_value": 310.0,
+        "best_bound": 46.2791,
+        "optimality_gap_pct": 85.0712,
+        "num_variables": 1342,
+        "num_constraints": 2875,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "OPTIMAL",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 1514.9,
+        "makespan": 45,
+        "weighted_tardiness": 32,
+        "objective_value": 109.0,
+        "best_bound": 109.0,
+        "optimality_gap_pct": 0.0,
+        "num_variables": 682,
+        "num_constraints": 958,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.1,
+        "makespan": 45,
+        "weighted_tardiness": 32,
+        "objective_value": 109.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 2563338,
+        "improvements": 46,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "OPTIMAL",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 480.9,
+        "makespan": 45,
+        "weighted_tardiness": 32,
+        "objective_value": 109.0,
+        "best_bound": 109.0,
+        "optimality_gap_pct": 0.0,
+        "num_variables": 682,
+        "num_constraints": 1069,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK02",
+      "num_jobs": 10,
+      "num_machines": 6,
+      "num_operations": 58,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 1.3,
+        "makespan": 38,
+        "weighted_tardiness": 195,
+        "objective_value": 428.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 1.1,
+        "makespan": 53,
+        "weighted_tardiness": 89,
+        "objective_value": 231.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60077.5,
+        "makespan": 71,
+        "weighted_tardiness": 281,
+        "objective_value": 633.0,
+        "best_bound": 35.8208,
+        "optimality_gap_pct": 94.3411,
+        "num_variables": 1975,
+        "num_constraints": 9070,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60018.0,
+        "makespan": 35,
+        "weighted_tardiness": 20,
+        "objective_value": 75.0,
+        "best_bound": 34.0,
+        "optimality_gap_pct": 54.6667,
+        "num_variables": 1057,
+        "num_constraints": 1456,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.1,
+        "makespan": 35,
+        "weighted_tardiness": 22,
+        "objective_value": 79.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 2632852,
+        "improvements": 66,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60032.5,
+        "makespan": 34,
+        "weighted_tardiness": 23,
+        "objective_value": 80.0,
+        "best_bound": 64.0,
+        "optimality_gap_pct": 20.0,
+        "num_variables": 1057,
+        "num_constraints": 1573,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK03",
+      "num_jobs": 15,
+      "num_machines": 8,
+      "num_operations": 150,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 5.6,
+        "makespan": 207,
+        "weighted_tardiness": 1156,
+        "objective_value": 2519.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 3.7,
+        "makespan": 395,
+        "weighted_tardiness": 1658,
+        "objective_value": 3711.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "UNKNOWN",
+        "engine": "milp_scip",
+        "solve_time_ms": 60236.9,
+        "makespan": null,
+        "weighted_tardiness": null,
+        "objective_value": null,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 8789,
+        "num_constraints": 25372,
+        "audit": {
+          "feasible": false,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60028.7,
+        "makespan": 206,
+        "weighted_tardiness": 208,
+        "objective_value": 622.0,
+        "best_bound": 123.0,
+        "optimality_gap_pct": 80.2251,
+        "num_variables": 2131,
+        "num_constraints": 2912,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.2,
+        "makespan": 204,
+        "weighted_tardiness": 207,
+        "objective_value": 618.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 893997,
+        "improvements": 128,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60039.3,
+        "makespan": 205,
+        "weighted_tardiness": 187,
+        "objective_value": 579.0,
+        "best_bound": 568.0,
+        "optimality_gap_pct": 1.8998,
+        "num_variables": 2131,
+        "num_constraints": 3213,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK04",
+      "num_jobs": 15,
+      "num_machines": 8,
+      "num_operations": 90,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 2.5,
+        "makespan": 81,
+        "weighted_tardiness": 285,
+        "objective_value": 651.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 2.0,
+        "makespan": 188,
+        "weighted_tardiness": 709,
+        "objective_value": 1606.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60042.4,
+        "makespan": 154,
+        "weighted_tardiness": 691,
+        "objective_value": 1536.0,
+        "best_bound": 54.1791,
+        "optimality_gap_pct": 96.4727,
+        "num_variables": 2383,
+        "num_constraints": 4896,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60018.7,
+        "makespan": 72,
+        "weighted_tardiness": 25,
+        "objective_value": 122.0,
+        "best_bound": 61.0,
+        "optimality_gap_pct": 50.0,
+        "num_variables": 1006,
+        "num_constraints": 1396,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.1,
+        "makespan": 74,
+        "weighted_tardiness": 37,
+        "objective_value": 148.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 1602642,
+        "improvements": 78,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60018.7,
+        "makespan": 67,
+        "weighted_tardiness": 32,
+        "objective_value": 131.0,
+        "best_bound": 83.0,
+        "optimality_gap_pct": 36.6412,
+        "num_variables": 1006,
+        "num_constraints": 1577,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK05",
+      "num_jobs": 15,
+      "num_machines": 4,
+      "num_operations": 106,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 3.1,
+        "makespan": 183,
+        "weighted_tardiness": 1267,
+        "objective_value": 2717.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 2.3,
+        "makespan": 239,
+        "weighted_tardiness": 584,
+        "objective_value": 1407.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60076.1,
+        "makespan": 302,
+        "weighted_tardiness": 2507,
+        "objective_value": 5316.0,
+        "best_bound": 128.9198,
+        "optimality_gap_pct": 97.5749,
+        "num_variables": 4131,
+        "num_constraints": 8760,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60019.2,
+        "makespan": 187,
+        "weighted_tardiness": 222,
+        "objective_value": 631.0,
+        "best_bound": 115.0,
+        "optimality_gap_pct": 81.775,
+        "num_variables": 1131,
+        "num_constraints": 1570,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59951.4,
+        "makespan": 182,
+        "weighted_tardiness": 215,
+        "objective_value": 612.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 1104393,
+        "improvements": 109,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60020.2,
+        "makespan": 187,
+        "weighted_tardiness": 192,
+        "objective_value": 571.0,
+        "best_bound": 244.0,
+        "optimality_gap_pct": 57.268,
+        "num_variables": 1131,
+        "num_constraints": 1783,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK06",
+      "num_jobs": 10,
+      "num_machines": 15,
+      "num_operations": 150,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 4.6,
+        "makespan": 85,
+        "weighted_tardiness": 443,
+        "objective_value": 971.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 3.5,
+        "makespan": 117,
+        "weighted_tardiness": 349,
+        "objective_value": 815.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "UNKNOWN",
+        "engine": "milp_scip",
+        "solve_time_ms": 60231.0,
+        "makespan": null,
+        "weighted_tardiness": null,
+        "objective_value": null,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 9132,
+        "num_constraints": 25985,
+        "audit": {
+          "feasible": false,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60026.7,
+        "makespan": 75,
+        "weighted_tardiness": 45,
+        "objective_value": 165.0,
+        "best_bound": 44.0,
+        "optimality_gap_pct": 73.3333,
+        "num_variables": 2237,
+        "num_constraints": 3055,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.2,
+        "makespan": 78,
+        "weighted_tardiness": 61,
+        "objective_value": 200.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 934171,
+        "improvements": 129,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60024.1,
+        "makespan": 70,
+        "weighted_tardiness": 78,
+        "objective_value": 226.0,
+        "best_bound": 52.0,
+        "optimality_gap_pct": 76.9912,
+        "num_variables": 2237,
+        "num_constraints": 3356,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK07",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "num_operations": 100,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 4.5,
+        "makespan": 216,
+        "weighted_tardiness": 2575,
+        "objective_value": 5366.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 3.4,
+        "makespan": 240,
+        "weighted_tardiness": 725,
+        "objective_value": 1690.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "UNKNOWN",
+        "engine": "milp_scip",
+        "solve_time_ms": 60141.9,
+        "makespan": null,
+        "weighted_tardiness": null,
+        "objective_value": null,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 4819,
+        "num_constraints": 16201,
+        "audit": {
+          "feasible": false,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60024.6,
+        "makespan": 163,
+        "weighted_tardiness": 114,
+        "objective_value": 391.0,
+        "best_bound": 128.0,
+        "optimality_gap_pct": 67.2634,
+        "num_variables": 1442,
+        "num_constraints": 1992,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.2,
+        "makespan": 152,
+        "weighted_tardiness": 141,
+        "objective_value": 434.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 1261792,
+        "improvements": 106,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60020.4,
+        "makespan": 153,
+        "weighted_tardiness": 124,
+        "objective_value": 401.0,
+        "best_bound": 179.0,
+        "optimality_gap_pct": 55.3616,
+        "num_variables": 1442,
+        "num_constraints": 2193,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK08",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "num_operations": 225,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 8.8,
+        "makespan": 565,
+        "weighted_tardiness": 3246,
+        "objective_value": 7057.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 7.8,
+        "makespan": 655,
+        "weighted_tardiness": 1752,
+        "objective_value": 4159.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60131.8,
+        "makespan": 769,
+        "weighted_tardiness": 6538,
+        "objective_value": 13845.0,
+        "best_bound": 335.5938,
+        "optimality_gap_pct": 97.5761,
+        "num_variables": 7253,
+        "num_constraints": 14337,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60060.0,
+        "makespan": 562,
+        "weighted_tardiness": 435,
+        "objective_value": 1432.0,
+        "best_bound": 398.0,
+        "optimality_gap_pct": 72.2067,
+        "num_variables": 2181,
+        "num_constraints": 3025,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.4,
+        "makespan": 560,
+        "weighted_tardiness": 1108,
+        "objective_value": 2776.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 458571,
+        "improvements": 165,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60233.1,
+        "makespan": 598,
+        "weighted_tardiness": 435,
+        "objective_value": 1468.0,
+        "best_bound": 1049.0,
+        "optimality_gap_pct": 28.5422,
+        "num_variables": 2181,
+        "num_constraints": 3476,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK09",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "num_operations": 240,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 36.3,
+        "makespan": 358,
+        "weighted_tardiness": 1795,
+        "objective_value": 3948.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 7.8,
+        "makespan": 556,
+        "weighted_tardiness": 2429,
+        "objective_value": 5414.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "FEASIBLE",
+        "engine": "milp_scip",
+        "solve_time_ms": 60352.4,
+        "makespan": 630,
+        "weighted_tardiness": 7048,
+        "objective_value": 14726.0,
+        "best_bound": 212.714,
+        "optimality_gap_pct": 98.5555,
+        "num_variables": 15889,
+        "num_constraints": 39664,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60043.2,
+        "makespan": 353,
+        "weighted_tardiness": 421,
+        "objective_value": 1195.0,
+        "best_bound": 118.0,
+        "optimality_gap_pct": 90.1255,
+        "num_variables": 3057,
+        "num_constraints": 4182,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.3,
+        "makespan": 355,
+        "weighted_tardiness": 426,
+        "objective_value": 1207.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 479031,
+        "improvements": 243,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60033.9,
+        "makespan": 362,
+        "weighted_tardiness": 209,
+        "objective_value": 780.0,
+        "best_bound": 521.0,
+        "optimality_gap_pct": 33.2051,
+        "num_variables": 3057,
+        "num_constraints": 4663,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    },
+    {
+      "instance_id": "MK10",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "num_operations": 240,
+      "fifo": {
+        "status": "FEASIBLE",
+        "engine": "fifo_kitting",
+        "solve_time_ms": 12.9,
+        "makespan": 272,
+        "weighted_tardiness": 2247,
+        "objective_value": 4766.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "spt": {
+        "status": "FEASIBLE",
+        "engine": "spt_kitting",
+        "solve_time_ms": 8.0,
+        "makespan": 459,
+        "weighted_tardiness": 2076,
+        "objective_value": 4611.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "milp": {
+        "status": "UNKNOWN",
+        "engine": "milp_scip",
+        "solve_time_ms": 60463.5,
+        "makespan": null,
+        "weighted_tardiness": null,
+        "objective_value": null,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 19669,
+        "num_constraints": 52326,
+        "audit": {
+          "feasible": false,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "cpsat_base": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60039.5,
+        "makespan": 275,
+        "weighted_tardiness": 520,
+        "objective_value": 1315.0,
+        "best_bound": 104.0,
+        "optimality_gap_pct": 92.0913,
+        "num_variables": 3405,
+        "num_constraints": 4653,
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      },
+      "sa": {
+        "status": "FEASIBLE",
+        "engine": "sa_metaheuristic",
+        "solve_time_ms": 59950.3,
+        "makespan": 248,
+        "weighted_tardiness": 842,
+        "objective_value": 1932.0,
+        "best_bound": null,
+        "optimality_gap_pct": null,
+        "num_variables": 0,
+        "num_constraints": 0,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        },
+        "iterations": 511147,
+        "improvements": 233,
+        "seed": 42
+      },
+      "vi_cpsat": {
+        "status": "FEASIBLE",
+        "engine": "ortools_cpsat",
+        "solve_time_ms": 60037.1,
+        "makespan": 266,
+        "weighted_tardiness": 318,
+        "objective_value": 902.0,
+        "best_bound": 190.0,
+        "optimality_gap_pct": 78.9357,
+        "num_variables": 3405,
+        "num_constraints": 5134,
+        "conflict_core": [],
+        "relaxation_options": [],
+        "audit": {
+          "feasible": true,
+          "violation_count": 0,
+          "violations": []
+        }
+      }
+    }
+  ]
+}

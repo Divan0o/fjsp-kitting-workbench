@@ -1,6 +1,8 @@
 # FJSP-Kitting Neuro-Symbolic Collaborative Scheduling Workbench
 
-> Language: **English** | [简体中文](README_zh.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918440.svg)](https://doi.org/10.5281/zenodo.24918440)
+
+> Language: **English** | [简体中文](README_zh.md) | [Preprint (Zenodo DOI)](https://doi.org/10.5281/zenodo.24918440)
 
 **Collaborative Flexible Job Shop Scheduling with Multi-Material Kitting Constraints via Large Language Models and Constraint Programming (OR-Tools CP-SAT)**
 
@@ -46,6 +48,20 @@ An end-to-end neuro-symbolic scheduling framework, reproducible benchmark suite,
 - experiments/: Reproducible raw solver results, publication tables, and 300 DPI figures
 - scripts/: End-to-end verification, benchmark, multi-model evaluation, and plotting scripts
 - start.sh: One-command local workbench launcher (http://127.0.0.1:8766)
+
+## Citation
+
+If you find this benchmark, solver model, or guardrail framework useful in your research, please cite the preprint:
+
+```bibtex
+@misc{fjsp_kitting_2026,
+  title        = {Collaborative Flexible Job Shop Scheduling with Multi-Material Kitting Constraints via Large Language Models and Constraint Programming},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24918440},
+  url          = {https://doi.org/10.5281/zenodo.24918440}
+}
+```
 
 ## License
 

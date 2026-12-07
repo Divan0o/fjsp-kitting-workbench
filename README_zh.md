@@ -1,6 +1,8 @@
 # FJSP-Kitting：考虑多物料齐套约束的大语言模型与约束规划协同柔性作业车间调度工作台
 
-> 语言切换：[English](README.md) | **简体中文**
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918440.svg)](https://doi.org/10.5281/zenodo.24918440)
+
+> 语言切换：[English](README.md) | **简体中文** | [英文预印本（Zenodo DOI）](https://doi.org/10.5281/zenodo.24918440)
 
 面向多品种小批量离散装备制造车间的端到端神经符号协同调度框架、可复现基准测试集与交互式 12 栏栅格工作台。项目坚持“**自然语言形式化（LLM）与精确求解/冲突诊断（OR-Tools CP-SAT）解耦**”原则，阻断大模型直接排程的硬约束违约风险。
 
@@ -44,6 +46,20 @@
 - experiments/：可复现求解原始数据、论文定稿表与 300 DPI 学术插图（paper_ready 与 paper_ready_v2）
 - scripts/：基准验证、批量求解、多模型评测与出图脚本
 - start.sh：一键启动本地交互式工作台（默认 http://127.0.0.1:8766）
+
+## 引用（Citation）
+
+如果本项目的多物料齐套基准、VI-CP-SAT 模型或三层护栏框架对你的研究有帮助，欢迎引用英文预印本：
+
+```bibtex
+@misc{fjsp_kitting_2026,
+  title        = {Collaborative Flexible Job Shop Scheduling with Multi-Material Kitting Constraints via Large Language Models and Constraint Programming},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24918440},
+  url          = {https://doi.org/10.5281/zenodo.24918440}
+}
+```
 
 ## 开源许可
 
